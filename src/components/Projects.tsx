@@ -23,7 +23,7 @@ const projects: ProjectSection[] = [
     items: [
       {
         title: "Truth or Dare | Vibe Coding",
-        link: "https://truth-or-dare-delta.vercel.app/",
+        link: "https://truth-or-dare-gaming.netlify.app/",
         description:
           "Eğlenceyi ve anlık kodlama ilhamını (vibe coding) seven biri olarak tasarladığım, modern ve interaktif bir Truth or Dare oyunu. Mükemmel bir kullanıcı deneyimi ve eğlenceli anlar için tasarlandı.",
       },
