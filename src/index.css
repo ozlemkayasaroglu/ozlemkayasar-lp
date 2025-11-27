@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@400;600;700;800&display=swap");
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -6,54 +6,57 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    background-color: #faf9f7; /* soft beige */
   }
 
   body {
     font-family: "Inter", system-ui, sans-serif;
     line-height: 1.6;
-    color: #1a1620; /* Daha da koyu, çok belirgin metin rengi */
+    color: #1a1614; /* daha da koyu, çok belirgin metin rengi */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
+
+  h1, h2, h3, h4 {
+    font-family: "Poppins", "Inter", system-ui, sans-serif;
+    color: #1a1614;
+    letter-spacing: -0.01em;
+    line-height: 1.05;
+    margin: 0 0 0.6rem 0;
+  }
+
+  h1 { font-size: 2.25rem; font-weight: 800; }
+  h2 { font-size: 1.75rem; font-weight: 700; }
+  h3 { font-size: 1.25rem; font-weight: 600; }
+
+  p { color: #333129; }
 
   /* Custom scrollbar */
-  ::-webkit-scrollbar {
-    width: 8px;
-  }
-
-  ::-webkit-scrollbar-track {
-    @apply bg-gray-100 dark:bg-gray-800;
-  }
-
-  ::-webkit-scrollbar-thumb {
-    @apply bg-gray-300 dark:bg-gray-600 rounded-full;
-  }
-
-  ::-webkit-scrollbar-thumb:hover {
-    @apply bg-gray-400 dark:bg-gray-500;
-  }
+  ::-webkit-scrollbar { width: 10px; }
+  ::-webkit-scrollbar-track { @apply bg-beige; }
+  ::-webkit-scrollbar-thumb { @apply bg-neutral-300 rounded-full; }
+  ::-webkit-scrollbar-thumb:hover { @apply bg-neutral-500; }
 }
 
 @layer components {
-  .section-padding {
-    @apply py-20 px-6;
-  }
-
-  .container-max {
-    @apply max-w-6xl mx-auto;
-  }
+  .section-padding { @apply py-20 px-6; }
+  .container-max { @apply max-w-6xl mx-auto; }
 
   .card {
-    @apply bg-white dark:bg-gray-800 rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300;
-    color: #1a1620; /* Kart içi metinler de daha koyu */
+    @apply bg-white rounded-2xl shadow-soft-lg transition-transform duration-400;
+    border: 1px solid rgba(26,22,20,0.04);
   }
 
   .btn-primary {
-    @apply bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium transition-all duration-300 transform hover:scale-105 hover:shadow-lg;
+    @apply bg-black text-beige px-6 py-3 rounded-lg font-medium transition-all duration-300 transform hover:scale-102 hover:shadow-lg;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
   }
+
+  .muted { color: #7f7466; }
 }
 
-/* Focus styles for accessibility */
 @layer utilities {
-  .focus-ring {
-    @apply focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 dark:focus:ring-offset-gray-900;
-  }
+  .focus-ring { @apply focus:outline-none focus:ring-2 focus:ring-gold focus:ring-offset-2; }
+  .text-gold { color: #b9925e; }
+  .bg-gold-ghost { background: rgba(185,146,94,0.06); }
 }

@@ -98,6 +98,15 @@ const projects: ProjectSection[] = [
           "Her bölümde, bu devrimsel teknolojinin hayatımızın farklı bir alanına nasıl nüfuz ettiğini ve bizi nasıl dönüştüreceğini anlamaya çalışıyorum.",
         platforms: ["Spotify", "Apple Podcasts", "YouTube"],
       },
+      {
+        title: "Neon Ofis",
+        link: "https://www.youtube.com/watch?v=m_7p3eLbnWY&list=PLvsZABeEsC5B8CdisgryovtTomSWlKC2X",
+        description:
+          "Neon Ofis, Japon animesi Neon Genesis Evangelion’dan yola çıkarak modern iş hayatının karanlık labirentlerine iniyor. Bu seride karakterlerin iç çatışmaları, yöneticilerin karar süreçleri ve organizasyonun gizli dinamikleri üzerinden; liderlik, stres, onay ihtiyacı, ve insan psikolojisinin kurumsal versiyonları konuşuluyor.",
+        approach:
+          " Psikolojiyle animeyi, kurumsal dünya ile içsel yolculuğu buluşturan bir sesli deneyim sunuyorum.",
+        platforms: ["Spotify", "Apple Podcasts", "YouTube"],
+      },
     ],
   },
   {
@@ -330,7 +339,16 @@ const Projects: React.FC<{ onBack?: () => void }> = ({}) => {
                   );
                 }
                 // Podcast kartı için embed
-                if (item.title === "Yapay Zeka ve...") {
+                if (
+                  item.title === "Yapay Zeka ve..." ||
+                  item.title === "Neon Ofis"
+                ) {
+                  const iframeSrc =
+                    item.title === "Neon Ofis"
+                      ? "https://open.spotify.com/embed/episode/3PpYc2vJKPol9qXOfG1Vwb?utm_source=generator"
+                      : "https://open.spotify.com/embed/episode/5N7CA9ULervQCfOXueBl7h?utm_source=generator&theme=0";
+                  const iframeHeight = "152";
+
                   return (
                     <div
                       key={idx}
@@ -408,9 +426,9 @@ const Projects: React.FC<{ onBack?: () => void }> = ({}) => {
                         <iframe
                           data-testid="embed-iframe"
                           style={{ borderRadius: "12px" }}
-                          src="https://open.spotify.com/embed/episode/5N7CA9ULervQCfOXueBl7h?utm_source=generator&theme=0"
+                          src={iframeSrc}
                           width="100%"
-                          height="152"
+                          height={iframeHeight}
                           frameBorder="0"
                           allowFullScreen={true}
                           allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
