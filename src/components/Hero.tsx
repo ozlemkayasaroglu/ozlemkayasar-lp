@@ -6,10 +6,8 @@ export default function Hero() {
           <div className="col-span-12 lg:col-span-8">
             <div className="space-y-8">
               <div className="border-l-4 border-black pl-8">
-                <h2 className="text-6xl md:text-8xl lg:text-9xl font-black serif leading-none mb-4">
-                  Frontend
-                  <br />
-                  Developer
+                <h2 className="text-5xl md:text-6xl lg:text-9xl font-black serif leading-none mb-4">
+                  Özlem K.
                 </h2>
                 <div className="h-1 w-32 bg-black mt-8"></div>
               </div>
@@ -21,9 +19,9 @@ export default function Hero() {
                 Based in Turkey
               </p>
               <p className="text-base leading-relaxed text-gray-700">
-                Etik Güzellik Savunucusu
+                Balancing AI, life & innovation
                 <br />
-                Pure Glowy App Creator
+                Podcaster | Ethical Beauty Advocate
               </p>
             </div>
           </div>
