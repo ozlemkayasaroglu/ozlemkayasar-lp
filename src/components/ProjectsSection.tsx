@@ -145,61 +145,66 @@ export default function ProjectsSection() {
   );
 
   return (
-    <section className="py-32 px-8 md:px-16 lg:px-24 bg-white" id="projects">
+    <section
+      className="py-12 xs:py-16 sm:py-24 md:py-32 px-3 xs:px-4 sm:px-8 md:px-16 lg:px-24 bg-white"
+      id="projects"
+    >
       <div className="max-w-[1600px] mx-auto">
-        <div className="grid grid-cols-12 gap-16">
+        <div className="grid grid-cols-12 gap-6 xs:gap-8 sm:gap-12 md:gap-16">
           <div className="col-span-12 md:col-span-4">
-            <div className="sticky top-32">
-              <h2 className="text-5xl text-stone-700 md:text-5xl font-black serif mb-8">
+            <div className="md:sticky md:top-32">
+              <h2 className="text-2xl xs:text-3xl sm:text-4xl md:text-5xl text-stone-700 font-black serif mb-4 xs:mb-6 sm:mb-8">
                 Projeler
               </h2>
-              <div className="h-1 w-16 bg-black mb-12"></div>
-              <div className="space-y-2">
-                {categoryTabs.map((tab) => (
-                  <button
-                    key={tab.key}
-                    onClick={() => setActiveTab(tab.key)}
-                    className={`block w-full text-left px-4 py-3 text-sm uppercase tracking-wider transition-all duration-200 ${
-                      activeTab === tab.key
-                        ? "bg-stone-800 text-white font-bold"
-                        : "bg-transparent text-gray-600 hover:bg-gray-100 font-medium"
-                    }`}
-                  >
-                    {tab.label}
-                  </button>
-                ))}
+              <div className="h-0.5 xs:h-1 w-10 xs:w-12 sm:w-16 bg-black mb-6 xs:mb-8 sm:mb-12"></div>
+              <div className="space-y-2 overflow-x-auto md:overflow-x-visible -mx-3 xs:-mx-4 sm:mx-0 px-3 xs:px-4 sm:px-0">
+                <div className="flex md:flex-col gap-2 pb-2 md:pb-0 min-w-max md:min-w-0">
+                  {categoryTabs.map((tab) => (
+                    <button
+                      key={tab.key}
+                      onClick={() => setActiveTab(tab.key)}
+                      className={`whitespace-nowrap md:w-full text-left px-2.5 xs:px-3 sm:px-4 py-1.5 xs:py-2 sm:py-3 text-[10px] xs:text-xs sm:text-sm uppercase tracking-wider transition-all duration-200 ${
+                        activeTab === tab.key
+                          ? "bg-stone-800 text-white font-bold"
+                          : "bg-transparent text-gray-600 hover:bg-gray-100 font-medium"
+                      }`}
+                    >
+                      {tab.label}
+                    </button>
+                  ))}
+                </div>
               </div>
             </div>
           </div>
           <div className="col-span-12 md:col-span-8">
             {activeSection && (
-              <div className="space-y-16">
+              <div className="space-y-8 xs:space-y-10 sm:space-y-12 md:space-y-16">
                 {activeSection.items.map((item, idx) => (
                   <article
                     key={idx}
-                    className="border-l-2 border-black pl-8 hover:border-gray-400 transition-colors duration-300"
+                    className="border-l-2 border-black pl-3 xs:pl-4 sm:pl-6 md:pl-8 hover:border-gray-400 transition-colors duration-300"
                   >
-                    <div className="flex items-start justify-between mb-4">
-                      <h3 className="text-2xl font-bold serif flex-1">
+                    <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between mb-2 xs:mb-3 sm:mb-4 gap-1.5 xs:gap-2">
+                      <h3 className="text-base xs:text-lg sm:text-xl md:text-2xl font-bold serif flex-1 leading-tight">
                         {item.title}
                       </h3>
                       {item.status && (
-                        <span className="text-xs uppercase tracking-wider text-gray-500 ml-4">
+                        <span className="text-[10px] xs:text-xs uppercase tracking-wider text-gray-500">
                           {item.status}
                         </span>
                       )}
                     </div>
-                    <p className="text-base leading-relaxed text-gray-700 mb-4">
+                    <p className="text-xs xs:text-sm sm:text-base leading-relaxed text-gray-700 mb-2 xs:mb-3 sm:mb-4">
                       {item.description}
                     </p>
                     {item.approach && (
-                      <p className="text-sm leading-relaxed text-gray-600 mb-4">
+                      <p className="text-[11px] xs:text-xs sm:text-sm leading-relaxed text-gray-600 mb-2 xs:mb-3 sm:mb-4">
                         <span className="font-semibold">Yaklaşım:</span>{" "}
                         {item.approach}
                       </p>
                     )}
                     {item.platforms && (
-                      <p className="text-sm text-gray-600 mb-4">
+                      <p className="text-[11px] xs:text-xs sm:text-sm text-gray-600 mb-2 xs:mb-3 sm:mb-4">
                         <span className="font-semibold">Platformlar:</span>{" "}
                         {item.platforms.join(", ")}
                       </p>
@@ -209,7 +214,7 @@ export default function ProjectsSection() {
                         href={item.link}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-block text-sm font-medium uppercase tracking-wider border-b-2 border-black hover:border-gray-400 transition-colors duration-200"
+                        className="inline-block text-[10px] xs:text-xs sm:text-sm font-medium uppercase tracking-wider border-b-2 border-black hover:border-gray-400 transition-colors duration-200"
                       >
                         View Project →
                       </a>
