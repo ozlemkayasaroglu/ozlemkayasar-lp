@@ -24,18 +24,18 @@ const conferences = [
 export default function ConferencesSection() {
   return (
     <section
-      className="py-32 px-8 md:px-16 lg:px-24 bg-gray-50"
+      className="py-12 xs:py-16 sm:py-24 md:py-32 px-3 xs:px-4 sm:px-8 md:px-16 lg:px-24 bg-gray-50"
       id="conferences"
     >
       <div className="max-w-[1600px] mx-auto">
-        <div className="grid grid-cols-12 gap-16">
+        <div className="grid grid-cols-12 gap-6 xs:gap-8 sm:gap-12 md:gap-16">
           <div className="col-span-12 md:col-span-4">
-            <div className="sticky top-32">
-              <h2 className="text-5xl text-stone-700 md:text-5xl font-black serif mb-4">
+            <div className="md:sticky md:top-32">
+              <h2 className="text-2xl xs:text-3xl sm:text-4xl md:text-5xl text-stone-700 font-black serif mb-3 xs:mb-4">
                 Etkinlik
               </h2>
-              <div className="h-1 w-16 bg-black mb-8"></div>
-              <p className="text-base leading-relaxed text-gray-700">
+              <div className="h-0.5 xs:h-1 w-10 xs:w-12 sm:w-16 bg-black mb-4 xs:mb-6 sm:mb-8"></div>
+              <p className="text-xs xs:text-sm sm:text-base leading-relaxed text-gray-700">
                 Teknoloji ve girişimcilik ekosistemine olan tutkum, beni sadece
                 kod yazmanın ötesine, bu alanlarda deneyimlerimi paylaşmaya
                 itiyor.
@@ -43,38 +43,41 @@ export default function ConferencesSection() {
             </div>
           </div>
           <div className="col-span-12 md:col-span-8">
-            <div className="space-y-12">
+            <div className="space-y-6 xs:space-y-8 sm:space-y-10 md:space-y-12">
               {conferences.map((event, idx) => (
-                <article key={idx} className="border-t border-gray-300 pt-8">
-                  <h3 className="text-3xl font-bold serif mb-6">
+                <article
+                  key={idx}
+                  className="border-t border-gray-300 pt-4 xs:pt-6 sm:pt-8"
+                >
+                  <h3 className="text-lg xs:text-xl sm:text-2xl md:text-3xl font-bold serif mb-3 xs:mb-4 sm:mb-6 leading-tight">
                     {event.title}
                   </h3>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 xs:gap-4 sm:gap-6 mb-3 xs:mb-4 sm:mb-6">
                     <div>
-                      <p className="text-sm uppercase tracking-wider text-gray-500 mb-1">
+                      <p className="text-[10px] xs:text-xs sm:text-sm uppercase tracking-wider text-gray-500 mb-1">
                         Role
                       </p>
-                      <p className="text-base font-medium">
+                      <p className="text-xs xs:text-sm sm:text-base font-medium">
                         {event.type} / {event.role}
                       </p>
                     </div>
                     <div>
-                      <p className="text-sm uppercase tracking-wider text-gray-500 mb-1">
+                      <p className="text-[10px] xs:text-xs sm:text-sm uppercase tracking-wider text-gray-500 mb-1">
                         Date & Location
                       </p>
-                      <p className="text-base font-medium">
+                      <p className="text-xs xs:text-sm sm:text-base font-medium">
                         {event.date} · {event.location}
                       </p>
                     </div>
                   </div>
-                  <p className="text-base leading-relaxed text-gray-700 mb-6">
+                  <p className="text-xs xs:text-sm sm:text-base leading-relaxed text-gray-700 mb-3 xs:mb-4 sm:mb-6">
                     {event.topic}
                   </p>
                   <a
                     href={event.link}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-block text-sm font-medium uppercase tracking-wider border-b-2 border-black hover:border-gray-400 transition-colors duration-200"
+                    className="inline-block text-[10px] xs:text-xs sm:text-sm font-medium uppercase tracking-wider border-b-2 border-black hover:border-gray-400 transition-colors duration-200"
                   >
                     Watch →
                   </a>
