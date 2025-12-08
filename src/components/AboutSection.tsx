@@ -1,4 +1,4 @@
-import profilePhoto from "../assets/ozlemkayasar.png";
+import profilePhoto from "../../assets/ozlemkayasar.png";
 import SocialMedia from "./SocialMedia";
 
 export default function AboutSection() {
@@ -12,10 +12,6 @@ export default function AboutSection() {
                 Hakkımda
               </h2>
               <div className="h-1 w-16 bg-black mb-6"></div>
-              <p className="text-base leading-relaxed text-gray-700">
-                Teknoloji, tasarım ve etik güzellik konularında paylaşımlar
-                yapıyorum.
-              </p>
             </div>
           </div>
 
@@ -25,13 +21,18 @@ export default function AboutSection() {
                 {/* Profile image in a circle above the role heading */}
 
                 <h3 className="text-2xl font-bold serif mb-6">
-                  Frontend Developer & Etik Güzellik Savunucusu
+                  Balancing AI, life & innovation | Podcaster | Ethical Beauty
+                  Advocate
                 </h3>
                 <p className="text-lg leading-relaxed text-gray-700 max-w-2xl">
-                  Kod, yapay zeka ve sürdürülebilir güzellik tutkusu ile dünyaya
-                  pozitif bir iz bırakmak için çalışıyorum. Pure Glowy App'in
-                  yaratıcısıyım. Gelin, bu doğallığı ve farkındalığı birlikte
-                  büyütelim!
+                  Kod, yapay zekâ ve büyüme odaklı düşünmeyi bir araya getirerek
+                  yeni fikirleri hayata geçirmeyi seviyorum. ArmonyApp’in büyüme
+                  tarafında çalışıyor, Pure Glowy, Gift Mind ve kafamda sürekli
+                  dönen bir sürü projeyle dijital dünyaya küçük küçük izler
+                  bırakıyorum. Benim için amaç; bir fikri alıp doğru içerikler,
+                  deneyler ve kullanıcı hikâyeleriyle büyütmek. Eğer sen de bir
+                  şeyleri birlikte daha görünür, daha etkili ve daha “bizim”
+                  yapmak istiyorsan — buradayım. Gel, büyütelim. 🌱✨
                 </p>
 
                 {/* Social icons row */}

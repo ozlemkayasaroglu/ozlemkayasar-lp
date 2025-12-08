@@ -26,17 +26,12 @@ export default function Header() {
             >
               Projeler
             </a>
-            <a
-              href="#conferences"
-              className="text-sm font-medium tracking-wide uppercase hover:opacity-50 transition-opacity duration-200"
-            >
-              Etkinlik
-            </a>
+
             <a
               href="#contact"
               className="text-sm font-medium tracking-wide uppercase hover:opacity-50 transition-opacity duration-200"
             >
-              İletişim
+              IletiSim
             </a>
           </nav>
         </div>
