@@ -1,21 +1,14 @@
-import React from "react";
-import { getPalette } from "../theme/palette";
+import SocialMedia from "./SocialMedia";
 
-const Footer: React.FC = () => {
-  const earthPastel = getPalette();
+export default function Footer() {
   return (
-    <footer
-      className="w-full mt-12 py-6 px-4 border-t"
-      style={{ borderColor: earthPastel.border, color: earthPastel.text2 }}
-    >
-      <div className="max-w-4xl mx-auto text-center text-sm">
-        © 2025  · All rights reserved
+    <footer className="py-12 bg-white">
+      <div className="max-w-[1200px] mx-auto px-8 flex flex-col md:flex-row items-center justify-between">
+        <div className="text-sm text-gray-600">
+          © {new Date().getFullYear()} Özlem Kayasaroğlu — All rights reserved.
+        </div>
+        <SocialMedia />
       </div>
     </footer>
   );
-};
-
-export default Footer;
-
-
-
+}
